@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Resume</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <main class="resume-page">
+      <!-- Header / Nav -->
+      <header class="site-header">
+        <nav class="navbar">
+          <a href="#about">個人介紹</a>
+          <a href="#skills">技能介紹</a>
+          <a href="#experience">個人經歷</a>
+          <a href="#contact">聯絡資訊</a>
+        </nav>
+      </header>
+
+      
+      <section class="hero-section" id="about">
+        <article class="card photo-card hover-card">
+          <img src="image/profile.jpg" alt="profile photo" class="profile-img" />
+        </article>
+
+        <article class="card intro-card hover-card">
+          <p class="section-tag">About Me</p>
+          <h1>詹力維</h1>
+          <h2>中原大學資訊管理學系</h2>
+          <div class="divider"></div>
+
+          <p>
+            我是一位個性直率、做事有效率的人，面對問題時習慣快速找到解決方法並付諸行動。
+            平時對資訊技術與系統開發具有高度興趣，喜歡透過實作來提升自己的能力。
+          </p>
+
+          <p>
+            在學期間持續累積程式開發與專案經驗，培養良好的邏輯思考能力與問題解決能力，
+            並希望未來能在軟體開發領域持續精進，成為具備實務能力的工程師。
+          </p>
+
+          <div class="trait-box">
+            <div class="trait-item">
+              <h3>個性</h3>
+              <p>直率果斷，做事講求效率，遇到問題會主動處理。</p>
+            </div>
+
+            <div class="trait-item">
+              <h3>優點</h3>
+              <p>做事不拘小節、執行力強，能在短時間內完成任務。</p>
+            </div>
+
+            <div class="trait-item">
+              <h3>缺點</h3>
+              <p>個性較為急躁，有時耐心不足，目前正透過規劃與自我調整來改善。</p>
+            </div>
+          </div>
+
+          <p class="slogan">「讀萬卷書不如行萬里路」</p>
+        </article>
+      </section>
+
+      
+      <section class="card skills-section hover-card" id="skills">
+        <p class="section-tag">Skills</p>
+        <h2>專業與技能</h2>
+
+        <article class="skill-group">
+          <h3>專業技能</h3>
+          <p class="skill-desc">
+            具備前端網頁製作與後端資料處理的基礎能力，能從介面設計到資料庫操作完成基本整合。
+          </p>
+
+          <div class="circle-grid">
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="85">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>85%</span>
+              </div>
+              <p>前端設計</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="80">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>80%</span>
+              </div>
+              <p>後端邏輯</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="78">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>78%</span>
+              </div>
+              <p>資料處理</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="82">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>82%</span>
+              </div>
+              <p>問題解決</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-group">
+          <h3>程式技能</h3>
+          <p class="skill-desc">
+            熟悉 Python、Java、HTML、CSS 與 SQL，具備基本前後端整合與資料庫操作能力。
+          </p>
+
+          <div class="circle-grid">
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="88">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>88%</span>
+              </div>
+              <p>Python</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="80">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>80%</span>
+              </div>
+              <p>Java</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="85">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>85%</span>
+              </div>
+              <p>HTML / CSS</p>
+            </div>
+
+            <div class="circle-card hover-card small-hover">
+              <div class="circle" data-percent="76">
+                <svg viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <span>76%</span>
+              </div>
+              <p>SQL</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+
+<section class="card experience-section hover-card" id="experience">
+  <p class="section-tag">Experience</p>
+  <h2>個人經歷</h2>
+
+  <div class="timeline">
+    <article class="timeline-item hover-card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-image">
+          <img src="image/intership1.jpg" alt="" />
+
+          <details class="exp-gallery">
+            <summary>查看更多實習照片</summary>
+            <div class="gallery-grid">
+              <img src="image/intership5.jpg" alt=" " />
+              <img src="image/intership2.jpg" alt=" " />
+              <img src="image/intership3.jpg" alt="" />
+              <img src="image/intership4.jpg" alt=" " />
+              <img src="image/intership6.jpg" alt=" "/>
+              <img src="image/CICD.jpg" alt=" " />
+              <img src="image/AMI codes.png" alt=" " />
+              <img src="image/AMI codes2.png" alt=" " />
+              <img src="image/INSYDE commit change.jpg" alt=" 4" />
+            </div>
+          </details>
+        </div>
+
+        <div class="timeline-text">
+          <h3>緯創未來之星實習計畫</h3>
+          <span class="timeline-date">去年暑假</span>
+
+          <p>
+            於去年暑假參加緯創「未來之星」實習計畫，在實習期間負責協助部門優化工作流程，
+            並設計一套自動編譯系統（Auto Compiler），成功將原本繁瑣的編譯與封包上傳流程自動化。
+          </p>
+
+          <p>
+            此系統能幫助同仁在每次作業中節省約 20 分鐘的時間，大幅提升工作效率，
+            也讓我學習到團隊分工合作以及實際職場的運作模式與文化。
+          </p>
+
+
+
+        </div>
+      </div>
+    </article>
+
+    <article class="timeline-item hover-card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-image">
+          <img src="image/travel7.jpg" alt="travel photo" />
+
+          <details class="exp-gallery">
+            <summary>查看更多環島照片</summary>
+            <div class="gallery-grid">
+              <img src="image/travel8.jpg" alt="travel photo 1" />
+              <img src="image/travel2.jpg" alt="travel photo 2" />
+              <img src="image/travel3.jpg" alt="travel photo 3" />
+              <img src="image/travel4.jpg" alt="travel photo 4" />
+            </div>
+          </details>
+        </div>
+
+        <div class="timeline-text">
+          <h3>機車環島經驗</h3>
+          <span class="timeline-date">去年年初</span>
+
+          <p>
+            曾與朋友進行機車環島，在過程中面對天氣變化、路況與突發狀況，
+            培養了即時應變能力與解決問題的能力。
+          </p>
+
+          <p>
+            此外，在行前規劃路線、住宿與時間安排的過程中，
+            也提升了整體規劃與統籌能力，是對自我成長很有幫助的經驗。
+          </p>
+
+        </div>
+      </div>
+    </article>
+
+    <article class="timeline-item hover-card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-image">
+          <img src="image/teacher2.jpg" alt="teacher photo" />
+
+          
+          <details class="exp-gallery">
+            <summary>查看更多教學照片</summary>
+            <div class="gallery-grid">
+              <img src="image/teacher1.jpg" alt="teacher photo 1" />
+              <img src="image/teacher3.jpg" alt="teacher photo 3" />
+            </div>
+          </details>
+        </div>
+
+        <div class="timeline-text">
+          <h3>安親班輔導老師</h3>
+          <span class="timeline-date">工讀經驗</span>
+
+          <p>
+            於安親班擔任輔導老師，負責協助學生課業與課堂管理，並曾代課英文課，
+            累積實際教學與帶班經驗。
+          </p>
+
+          <p>
+            在過程中學會如何維持課堂秩序、吸引學生注意力，
+            並讓學生以尊重與認真的態度參與學習，提升了溝通能力與領導能力。
+          </p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+      
+      <footer class="card contact-section hover-card" id="contact">
+        <p class="section-tag">Contact</p>
+        <h2>聯絡資訊</h2>
+
+        <div class="contact-grid">
+          <a href="mailto:lw94.chan@gmail.com" class="contact-link">Email：lw94.chan@gmail.com</a>
+          <a href="https://line.me/ti/p/iyaY3XxxO8" target="_blank" class="contact-link">Line</a>
+          <a href="https://www.instagram.com/lw0324/" target="_blank" class="contact-link">個人IG</a>
+          <a href="https://www.instagram.com/lifein2whee1s/" target="_blank" class="contact-link">紀錄騎車IG</a>
+        </div>
+
+        <p class="copyright">© 2025 Li-Wei Zhan. All Rights Reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/script.js"></script>
+
+</body>
+</html>
